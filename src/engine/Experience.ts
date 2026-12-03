@@ -117,17 +117,16 @@ export class Experience {
 
     // Front wall is built around a large panoramic window opening.
     const frontZ = -7.7;
-    this.box(cabin, 1.0, 4.0, 0.22, [-3.7, 1.95, frontZ], warmWall);
-    this.box(cabin, 1.0, 4.0, 0.22, [3.7, 1.95, frontZ], warmWall);
-    this.box(cabin, 6.4, 0.65, 0.22, [0, 0.32, frontZ], warmWall);
-    this.box(cabin, 6.4, 0.48, 0.22, [0, 3.72, frontZ], warmWall);
+    this.box(cabin, 0.5, 4.0, 0.22, [-3.95, 1.95, frontZ], warmWall);
+    this.box(cabin, 0.5, 4.0, 0.22, [3.95, 1.95, frontZ], warmWall);
+    this.box(cabin, 7.4, 0.42, 0.22, [0, 0.21, frontZ], warmWall);
+    this.box(cabin, 7.4, 0.38, 0.22, [0, 3.81, frontZ], warmWall);
 
-    // Window frame and sill.
-    this.box(cabin, 6.45, 0.13, 0.32, [0, 0.68, -7.55], darkTrim);
-    this.box(cabin, 6.45, 0.13, 0.32, [0, 3.48, -7.55], darkTrim);
-    this.box(cabin, 0.13, 2.8, 0.32, [-3.2, 2.08, -7.55], darkTrim);
-    this.box(cabin, 0.13, 2.8, 0.32, [3.2, 2.08, -7.55], darkTrim);
-    this.box(cabin, 0.07, 2.66, 0.12, [0, 2.08, -7.48], 0x8c7964);
+    // Wider, taller panoramic window with a slim frame and no center divider.
+    this.box(cabin, 7.35, 0.11, 0.32, [0, 0.48, -7.55], darkTrim);
+    this.box(cabin, 7.35, 0.11, 0.32, [0, 3.52, -7.55], darkTrim);
+    this.box(cabin, 0.11, 3.04, 0.32, [-3.65, 2.0, -7.55], darkTrim);
+    this.box(cabin, 0.11, 3.04, 0.32, [3.65, 2.0, -7.55], darkTrim);
 
     // Long side benches with simple upholstered cushions and backrests.
     for (const side of [-1, 1]) {
