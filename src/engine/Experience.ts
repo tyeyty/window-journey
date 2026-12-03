@@ -34,7 +34,6 @@ export class Experience {
   private ground!: THREE.Mesh;
   private scenery: Scenery = "forest";
   private timeOfDay: TimeOfDay = "morning";
-  private viewMode: ViewMode = "real3d";
   private cameraYaw = 0;
   private cameraPitch = 0;
   private dragging = false;
@@ -125,7 +124,6 @@ export class Experience {
   }
 
   setViewMode(mode: ViewMode) {
-    this.viewMode = mode;
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, mode === "scenic" ? 1 : 1.5));
     this.resize();
   }
