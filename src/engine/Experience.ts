@@ -90,7 +90,6 @@ export class Experience {
     depth: number,
     position: [number, number, number],
     color: number,
-    roughness = 0.9,
   ) {
     const material = new THREE.MeshBasicMaterial({ color });
     const mesh = new THREE.Mesh(new THREE.BoxGeometry(width, height, depth), material);
