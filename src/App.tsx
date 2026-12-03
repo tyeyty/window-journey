@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Experience } from "./engine/Experience";
-import type { JourneySettings, Scenery, TimeOfDay, ViewMode, Weather } from "./types";
+import type { JourneySettings, Scenery, TimeOfDay, Weather } from "./types";
 
 const DEFAULTS: JourneySettings = {
   scenery: "forest",
